@@ -1,0 +1,26 @@
+[
+  {
+    "step": 200,
+    "episode_reward": 8.873881603591144
+  },
+  {
+    "step": 400,
+    "episode_reward": -7.124971050652675
+  },
+  {
+    "step": 500,
+    "episode_reward": 19.174930055160075
+  },
+  {
+    "step": 200,
+    "episode_reward": -7.188466309104115
+  },
+  {
+    "step": 400,
+    "episode_reward": 12.8392057295423
+  },
+  {
+    "step": 500,
+    "episode_reward": -4.275928169023246
+  }
+]
